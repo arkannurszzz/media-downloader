@@ -39,3 +39,8 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# yt-dlp files
+yt-dlp.exe
+yt-dlp
+*player-script.js
